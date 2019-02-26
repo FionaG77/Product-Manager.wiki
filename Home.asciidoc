@@ -1,2 +1,10 @@
-Welcome to the Product-Manager wiki!
-测试
+Welcome to Fiona's Product-Manager wiki!
+在这里，我会记录产品学习所得，工作经验和教训，对过往的思考，并去向未来。
+分享我最喜欢的三句话：
+1、日拱一卒无有尽,功不唐捐终入海。
+2、既已往之不谏，知来者之可追。
+3、On three words，I can sum up everything I've learned from life so far.
+   用三个字，我可以总结出至今为止我从生活中学到的所有东西：
+   IT GOES ON.
+   它一直在继续。
+
